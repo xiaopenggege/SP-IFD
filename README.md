@@ -1,4 +1,4 @@
-# SP-IFD: Spatial Prototypes for Few-Shot Image Forgery Detection
+# SP-IFD: Spatial Prototypes for Few-Shot Image Forgery Type Detection
 Authors：Jianpeng Hou, Xiaofeng Wang, Shanmin Pang
 keywords：Few-shot learning, Image forgery detection, Metric learning, Fine-grained classification
 
